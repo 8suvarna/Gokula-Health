@@ -1,0 +1,6 @@
+{
+  "name": "Gokula-Health — Cattle Health Tracker",
+  "description": "A comprehensive cattle health and milk production tracker for farmers, featuring cattle profile management, daily milk diary, vaccination reminders, and dairy analytics.",
+  "requestFramePermissions": ["camera", "notifications"],
+  "majorCapabilities": []
+}
