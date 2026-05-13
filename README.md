@@ -11,11 +11,6 @@
 ![former profile page](<Screenshot 2026-05-13 112836.png>)
 
 ![Notifications](<Screenshot 2026-05-13 212747.png>)
-# Run and deploy  AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/0b38b3a6-dca2-4f27-ab80-620c00296822
 
 ## Run Locally
 
